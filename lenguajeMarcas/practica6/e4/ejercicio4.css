@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 100vh;
+    background-color: #FFFCE9;
+}
+
+div {
+    display: flex;
+    box-sizing: border-box;
+}
+
+.CNT_PRINCIPAL {
+    background-color: #FFFCE9;
+     height: 100%;
+     width: 100%;
+     display: flex;
+     flex-direction: row;
+}
+
+.CNT_MENU {
+    background-color: #004C4C;
+    color: #FFFBE7;
+    height: 100%;
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+#img_menu {
+    height: 20%;
+    width: 90%;
+    object-fit: cover;
+    object-position: 90% 30%;
+}
+
+#UL_MENU {
+    margin-top: 30px;
+    list-style: none;
+
+}
+
+#li_menu {
+    margin-bottom: 20px;
+    font-size: 5vmin;
+}
+
+
+.CNT_PAGINA {
+    height: 100%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.CNT_PAGINA_1{
+    height: 20%;
+    width: 100%;
+    color: #004C4C;
+    font-size: 6vmin;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+.CNT_PAGINA_1_TITULO{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.CNT_PAGINA_1_IMG{
+    height: 100%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#p_titulo {
+    font-size: 6vmin;
+}
+
+#p_texto {
+    font-size: 3vmin;
+}
